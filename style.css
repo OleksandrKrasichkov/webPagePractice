@@ -3,6 +3,12 @@
     font-family: monospace;
     font-size: 32px;
 }
+#firstBody{
+    background-image: url("images/background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
 #blackSquare{
     background-color: black;
     position:absolute;
@@ -15,6 +21,19 @@
     padding-left: 5%;
     padding-right: 5%;
 
+}
+form{
+    position: absolute;
+    left: 50%;
+    transform: translate(-50%,0);
+    border-style: solid;
+    border-width: 0.3vw;
+    border-color: white;
+    padding: 5% 5% 5% 5%;
+}
+#firstHeader{
+    margin-top: 5%;
+    text-align: center;
 }
 #image{
     width: 100%;
@@ -49,7 +68,7 @@
 }
 #phrase{
     margin-top: 0;
-    width: 25vw;
+    width: 24vw;
     overflow-wrap: break-word;
 }
 #phrase, #element {

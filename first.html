@@ -1,19 +1,22 @@
 <html>
     <head>
+        <meta charset="UTF-8">
         <title>My Project</title>
         <link rel="stylesheet" href="style.css">
     </head>
-    <body style="background-color: black;">
-        <h1 style="color: white;">Fill in the form below please</h1>
+    <body id="firstBody">
+        <h1 id="firstHeader" style="color: white;">Fill in the form below please</h1>
+        <br>
         <form action="second.html" method="get">
             <input type="text" placeholder="Type your phrase..." name="inputText">
             <br>
+            <h2 style="color: white;">Choose your element:</h2>
             🔥<input type="radio" name="element" checked title="Fire" value="fire">
             💧<input type="radio" name="element" title="Water" value="water">
             <br>
             💨<input type="radio" name="element" title="Wind" value="wind">
             🌱<input type="radio" name="element" title="Earth" value="earth">
-            <br>
+            <br><br>
             <input type="submit" value="-send-">
         </form>
     </body>

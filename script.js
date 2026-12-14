@@ -63,7 +63,7 @@ for (let letter of phrase){
     counter++;
 }
 arrow.style.transform = `rotate(${-counter * 10}deg)`;
-arrow.title = "arrow " + counter*10 + " deg";
+arrow.title = arrow.src.split("/").pop() + " " + counter*10 + " deg";
 
 let nextButton = document.getElementById("nextButton");
 let previousButton = document.getElementById("previousButton");
@@ -81,5 +81,13 @@ previousButton.addEventListener("click", function(){
     image.src = elementToEverything[element]["images"][currentIndex];
     image.title = image.src.split("/").pop();
 })
+
+let previousArrow = document.getElementById("previousButtonArrow");
+let nextArrow = document.getElementById("nextButtonArrow");
+previousArrow.title = previousArrow.src.split("/").pop();
+previousArrow.title = "previous" + previousArrow.title.split("next")[1];
+nextArrow.title = nextArrow.src.split("/").pop();
+
+
 
 
